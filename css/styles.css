@@ -1,0 +1,323 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    margin: 0;
+}
+
+body {
+    overflow-x: clip;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222222;
+}
+
+/* ENCABEZADO PRINCIPAL */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #111827;
+    color: #ffffff;
+}
+
+/* NOMBRE DE LA ÓPTICA */
+header h1 {
+    margin: 0;
+    color: #d4af66;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 6px 0 0;
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+nav a:hover {
+    color: #d4af66;
+}
+
+
+/* SECCIÓN DE PRESENTACIÓN */
+.presentacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 7%;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* TEXTO DE PRESENTACIÓN */
+.presentacion-texto {
+    flex: 1;
+}
+
+.presentacion-texto h2 {
+    color: #d4af66;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.presentacion-texto p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ffffff;
+}
+
+/* IMAGEN */
+.presentacion img {
+    flex: 1;
+    width: 50%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* SECCIÓN DE CONTACTO */
+.contacto {
+    background-color: #111827;
+    color: #ffffff;
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.contacto h2 {
+    color: #d4af66;
+    font-size: 28px;
+}
+
+.contacto p {
+    margin-bottom: 30px;
+}
+
+/* FORMULARIO */
+.contacto form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+/* ETIQUETAS */
+.contacto label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* CAMPOS DE TEXTO */
+.contacto input,
+.contacto textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #d4af66;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+/* ÁREA DEL MENSAJE */
+.contacto textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* BOTÓN */
+.contacto button {
+    background-color: #d4af66;
+    color: #111827;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contacto button:hover {
+    background-color: #ffffff;
+}
+
+/* SECCIÓN DE HORARIOS */
+.horarios {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.horarios h2 {
+    color: #d4af66;
+    font-size: 28px;
+}
+
+.horarios p {
+    margin-bottom: 30px;
+}
+
+/* TABLA DE INFORMACIÓN */
+.horarios table {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+/* ENCABEZADOS Y CELDAS */
+.horarios th,
+.horarios td {
+    padding: 15px;
+    border: 1px solid #d4af66;
+}
+
+/* ENCABEZADOS */
+.horarios th {
+    background-color: #111827;
+    color: #d4af66;
+}
+
+/* FILAS */
+.horarios td {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* SECCIÓN MULTIMEDIA */
+.multimedia {
+    background-color: #111827;
+    color: #ffffff;
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.multimedia h2 {
+    color: #d4af66;
+    font-size: 28px;
+}
+
+.multimedia p {
+    margin-bottom: 30px;
+}
+
+/* VIDEO */
+.video {
+    max-width: 700px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+}
+
+/* PIE DE PÁGINA */
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 7%;
+}
+
+.footer h3 {
+    color: #d4af66;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    margin: 10px 0;
+}
+
+/* REDES SOCIALES */
+.redes-sociales {
+    margin: 20px 0;
+}
+
+.redes-sociales a {
+    color: #d4af66;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.redes-sociales a:hover {
+    color: #ffffff;
+}
+
+/* DERECHOS DE AUTOR */
+.footer .copyright {
+    font-size: 13px;
+    color: #cccccc;
+    margin-top: 20px;
+}
+
+/* DISEÑO RESPONSIVE PARA CELULARES */
+@media (max-width: 768px) {
+
+    /* ENCABEZADO */
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* PRESENTACIÓN */
+    .presentacion {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .presentacion img {
+        width: 100%;
+    }
+/* CONTROL DEL ANCHO DE LOS ELEMENTOS */
+img,
+iframe {
+    max-width: 100%;
+}
+
+header,
+main,
+section,
+footer {
+    max-width: 100%;
+}
+
+}
